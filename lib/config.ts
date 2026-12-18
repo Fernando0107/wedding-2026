@@ -236,7 +236,7 @@ export const siteConfig = {
         details: [
           { label: "Banco", value: "Banco Industrial" },
           { label: "Tipo Cuenta", value: "Ahorros" },
-          { label: "No. de Cuenta", value: "5554458843" },
+          { label: "No. de Cuenta", value: "4458843" },
           { label: "A nombre de", value: "Carol Castillo" }
         ],
       },
